@@ -1,0 +1,15 @@
+ House Price Prediction
+
+# Dataset:
+# Use the California Housing Dataset from scikit-learn.
+
+# Tasks:
+# 1. Load the California Housing dataset.
+# 2. Split the data into training and testing sets.
+# 3. Apply feature scaling.
+# 4. Build a Sequential Neural Network with at least 2 Dense hidden layers.
+# 5. Use ReLU activation in the hidden layers.
+# 6. Compile and train the model for a suitable number of epochs.
+# 7. Evaluate the model using Mean Squared Error (MSE).
+# 8. Plot the Training Loss and Validation Loss.
+# 9. Briefly comment on the obtained results.

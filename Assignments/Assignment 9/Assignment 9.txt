@@ -1,0 +1,29 @@
+Task: Bank Marketing Classification
+
+Objective
+
+Build and compare two machine learning models (Logistic Regression and Support Vector Machine (SVM)) to predict the target variable y, which indicates whether a customer will subscribe to a bank term deposit (yes/no).
+
+Task Requirements
+Load the dataset.
+Explore the dataset using:
+head()
+info()
+describe()
+Check for duplicated rows.
+Check for missing values.
+Identify the target variable (y) and separate the features (X) from the target (y).
+Identify numerical and categorical features.
+Encode the categorical features.
+Scale the numerical features.
+Split the dataset into training and testing sets.
+Train a Logistic Regression model.
+Train an SVM Classifier.
+Evaluate both models using:
+Accuracy
+Confusion Matrix
+Classification Report
+Compare the performance of both models by answering the following questions:
+Which model performed better?
+Why do you think it performed better?
+Which evaluation metric did you rely on, and why?

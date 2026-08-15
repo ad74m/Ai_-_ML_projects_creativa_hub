@@ -1,0 +1,21 @@
+📌 Task – Salary Prediction using Linear Regression
+
+Create a new Google Colab Notebook and build a Linear Regression model to predict employee salaries using the provided dataset.
+
+Requirements:
+1. Load the dataset.
+2. Explore the dataset.
+3. Check for missing values.
+4. Check for duplicated values.
+5. Handle missing values (if any).
+6. Prepare the data for modeling.
+7. Split the dataset into training and testing sets.
+8. Train a Linear Regression model.
+9. Predict the salary for the test data.
+10. Evaluate the model using:
+    - Mean Absolute Error (MAE)
+    - Mean Squared Error (MSE)
+11. Display the actual and predicted salary values.
+12. Write a brief conclusion about the model's performance.
+
+Target: Salary
