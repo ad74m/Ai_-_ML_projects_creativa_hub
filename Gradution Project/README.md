@@ -1,5 +1,6 @@
 # Smart Recruitment Assistant - Candidate Job-Change Prediction
 
+
 ## Project Overview
 An end-to-end machine learning system that predicts whether a job/training candidate is likely to look for a new job or stay, based on demographic, educational, experience, and company-related information. The goal is to help recruitment and HR teams screen candidates and understand the factors driving attrition risk.
 
